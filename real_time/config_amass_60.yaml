@@ -1,0 +1,17 @@
+# HRI real-time configuration for AMASS (SMPL, 60 fps)
+body_model_type: smpl
+
+# Temporal configuration
+input_n: 120
+output_n: 60
+framerate: 60
+
+# Model architecture
+in_features: 54
+num_stage: 12
+d_model: 256
+kernel_size: 10
+dct_n: 30
+
+# Checkpoint directory containing ckpt_best.pth.tar (update to your local path)
+ckpt: path/to/hri_amass_60_checkpoint

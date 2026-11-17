@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.pt
+*.pth
+*.pth.tar
+.DS_Store
+.vscode/
