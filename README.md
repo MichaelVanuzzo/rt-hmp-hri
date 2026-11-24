@@ -64,4 +64,4 @@ If you use this real-time integration or the RT-HMP framework, please also cite:
 
 ## License
 
-MIT License — see [LICENSE](LICENSE) (matching the upstream MIT license declaration by Wei Mao et al.; RT-HMP real-time wrapper extensions by Michael Vanuzzo).
+MIT License (see [LICENSE](LICENSE), matching the upstream MIT license declaration by Wei Mao et al.; RT-HMP real-time wrapper extensions by Michael Vanuzzo).
